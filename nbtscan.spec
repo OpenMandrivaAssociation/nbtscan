@@ -10,6 +10,11 @@ Source0:	http://www.inetcat.net/software/%{name}-%{version}.tar.gz
 Patch0:		nbtscan-1.5.1-makefile.patch
 BuildRoot:	%{_tmppath}/%{name}-%{version}-%{release}-root
 
+BuildRequires:	autoconf
+BuildRequires:	automake
+BuildRequires:	libtool-base
+BuildRequires:	slibtool
+BuildRequires:	make
 %description
 NBTscan is a program for scanning IP networks for NetBIOS name information.
 It sends a NetBIOS status query to each address in supplied range and lists
