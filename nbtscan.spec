@@ -1,10 +1,10 @@
 Summary:	Tool to gather NetBIOS info from Windows networks
 Name:		nbtscan
 Version:	1.5.1
-Release:	6
+Release:	7
 Group:		Networking/Other
 License:	GPL
-URL:		https://www.inetcat.net/software/nbtscan.html
+URL:		https://github.com/resurrecting-open-source-projects/nbtscan
 Source0:	http://www.inetcat.net/software/%{name}-%{version}.tar.gz
 #add $DESTDIR to make install
 Patch0:		nbtscan-1.5.1-makefile.patch
