@@ -23,7 +23,7 @@ received information in human readable form.
 %prep
 
 %setup -qn %{name}-%{version}a
-%patch0 -p1
+%patch 0 -p1
 
 %build
 
