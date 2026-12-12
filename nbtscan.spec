@@ -26,7 +26,8 @@ received information in human readable form.
 %patch 0 -p1
 
 %build
-
+# 1.5.1 is K&R. Clang's default C standard rejects implicit int.
+export CFLAGS="%{optflags} -std=gnu89"
 %configure2_5x
 
 %make
